@@ -86,14 +86,6 @@
                                 </form>
                             </div>
                         </div>
-                    @else
-                        <a href="{{ route('login') }}" class="h-9 px-3 rounded-full text-xs font-semibold text-rased-900/80 hover:text-rased-950 hover:bg-white inline-flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0">
-                            <span>{{ __('nav.login') }}</span>
-                        </a>
-                        <a href="{{ route('register') }}" class="h-9 px-4 rounded-full bg-rased-900 text-white text-xs font-bold hover:bg-rased-800 shadow-sm hover:shadow inline-flex items-center gap-1.5 transition-all whitespace-nowrap shrink-0">
-                            <span>{{ $locale === 'fr' ? 'Adhérer' : 'Join' }}</span>
-                            <span class="text-gold-400" aria-hidden="true">↗</span>
-                        </a>
                     @endauth
                 </div>
 
@@ -121,18 +113,15 @@
                 </a>
             @endforeach
 
-            <div class="pt-3 mt-3 border-t border-rased-900/10 grid grid-cols-2 gap-2.5">
-                @auth
+            @auth
+                <div class="pt-3 mt-3 border-t border-rased-900/10 grid grid-cols-2 gap-2.5">
                     <a href="{{ route('dashboard') }}" class="h-10 px-4 rounded-xl border border-rased-900/15 bg-white text-xs font-bold text-rased-900 whitespace-nowrap inline-flex items-center justify-center">{{ __('nav.dashboard') }}</a>
                     <form method="POST" action="{{ route('logout') }}">
                         @csrf
                         <button type="submit" class="w-full h-10 px-4 rounded-xl bg-rased-900 text-white text-xs font-bold whitespace-nowrap">{{ __('nav.logout') }}</button>
                     </form>
-                @else
-                    <a href="{{ route('login') }}" class="h-10 px-4 rounded-xl border border-rased-900/15 bg-white text-xs font-bold text-rased-900 whitespace-nowrap inline-flex items-center justify-center">{{ __('nav.login') }}</a>
-                    <a href="{{ route('register') }}" class="h-10 px-4 rounded-xl bg-rased-900 text-white text-xs font-bold whitespace-nowrap inline-flex items-center justify-center">{{ $locale === 'fr' ? 'Adhérer' : 'Join' }}</a>
-                @endauth
-            </div>
+                </div>
+            @endauth
         </div>
     </nav>
 </header>
