@@ -16,8 +16,9 @@
             </nav>
         </div>
 
-        <div class="mt-8 pt-6 border-t border-white/10 text-xs text-white/40">
-            &copy; {{ date('Y') }} RASED · {{ __('footer.rights') }}
+        <div class="mt-8 pt-6 border-t border-white/10 text-xs text-white/40 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <span>&copy; {{ date('Y') }} RASED · {{ __('footer.rights') }}</span>
+            <span>{{ app()->getLocale() === 'fr' ? 'Réalisé par' : 'Built by' }} Korilab</span>
         </div>
     </div>
 </footer>
