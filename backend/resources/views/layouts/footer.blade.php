@@ -17,7 +17,7 @@
         </div>
 
         <div class="mt-8 pt-6 border-t border-white/10 text-xs text-white/40">
-            &copy; {{ date('Y') }} RASED — {{ __('footer.rights') }}
+            &copy; {{ date('Y') }} RASED · {{ __('footer.rights') }}
         </div>
     </div>
 </footer>

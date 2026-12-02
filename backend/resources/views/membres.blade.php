@@ -101,17 +101,17 @@
                     <div class="border border-rased-900/10 rounded-xl p-5 bg-white">
                         <p class="text-xs font-bold text-gold-700 mb-1">Rabat · MAR</p>
                         <p class="text-sm font-semibold text-rased-950">Faculté des Sciences de l’Éducation · Université Mohammed V</p>
-                        <p class="text-xs text-rased-900/55 mt-1">Pr Abdellatif Kidai — {{ $locale === 'fr' ? 'Présidence & Membre fondateur' : 'Presidency & Founding Member' }}</p>
+                        <p class="text-xs text-rased-900/55 mt-1">Pr Abdellatif Kidai · {{ $locale === 'fr' ? 'Présidence & Membre fondateur' : 'Presidency & Founding Member' }}</p>
                     </div>
                     <div class="border border-rased-900/10 rounded-xl p-5 bg-white">
                         <p class="text-xs font-bold text-gold-700 mb-1">Nouakchott · MRT</p>
                         <p class="text-sm font-semibold text-rased-950">École Normale Supérieure de Nouakchott</p>
-                        <p class="text-xs text-rased-900/55 mt-1">Pr Mohamed Aly Louly — {{ $locale === 'fr' ? 'Secrétariat général & Membre fondateur' : 'General Secretariat & Founding Member' }}</p>
+                        <p class="text-xs text-rased-900/55 mt-1">Pr Mohamed Aly Louly · {{ $locale === 'fr' ? 'Secrétariat général & Membre fondateur' : 'General Secretariat & Founding Member' }}</p>
                     </div>
                     <div class="border border-rased-900/10 rounded-xl p-5 bg-white">
                         <p class="text-xs font-bold text-gold-700 mb-1">Dakar · SEN</p>
                         <p class="text-sm font-semibold text-rased-950">FASTEF · Université Cheikh Anta Diop de Dakar</p>
-                        <p class="text-xs text-rased-900/55 mt-1">Pr Moustapha Sokhna — {{ $locale === 'fr' ? 'Pôle numérique & Membre fondateur' : 'Digital Hub & Founding Member' }}</p>
+                        <p class="text-xs text-rased-900/55 mt-1">Pr Moustapha Sokhna · {{ $locale === 'fr' ? 'Pôle numérique & Membre fondateur' : 'Digital Hub & Founding Member' }}</p>
                     </div>
                 </div>
             </div>

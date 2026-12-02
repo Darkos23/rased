@@ -52,7 +52,7 @@
                     </div>
                 </a>
             @empty
-                <p class="text-rased-900/55 col-span-2">{{ __('nav.articles') }} — {{ __('members.progressive_note') }}</p>
+                <p class="text-rased-900/55 col-span-2">{{ __('nav.articles') }} · {{ __('members.progressive_note') }}</p>
             @endforelse
         </div>
 

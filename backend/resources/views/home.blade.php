@@ -169,7 +169,7 @@ $dateFmt = fn ($date, $opts = []) => $date->locale($locale)->isoFormat($opts['fo
         </div>
     </section>
 
-    {{-- ANCRAGE CONTINENTAL — carte interactive --}}
+    {{-- ANCRAGE CONTINENTAL · carte interactive --}}
     @php
         $hubCoords = ['MAR' => [222, 88], 'MRT' => [145, 198], 'SEN' => [128, 248]];
     @endphp
