@@ -1,20 +1,21 @@
 <div
     x-data="{
         playing: false,
-        muted: (() => { try { return localStorage.getItem('rased-music-muted') === '1' } catch (e) { return false } })(),
+        isMuted() {
+            try { return localStorage.getItem('rased-music-muted') === '1' } catch (e) { return false }
+        },
         tryStart() {
-            if (this.muted) return
+            if (this.isMuted()) return
             this.$refs.audio.play().catch(() => {})
         },
         toggle() {
-            if (this.playing) {
-                this.$refs.audio.pause()
-                this.muted = true
+            const audio = this.$refs.audio
+            if (!audio.paused) {
+                audio.pause()
                 try { localStorage.setItem('rased-music-muted', '1') } catch (e) {}
             } else {
-                this.muted = false
                 try { localStorage.removeItem('rased-music-muted') } catch (e) {}
-                this.$refs.audio.play().catch(() => {})
+                audio.play().catch(() => {})
             }
         },
     }"
