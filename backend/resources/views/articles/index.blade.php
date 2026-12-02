@@ -48,7 +48,13 @@
                             <p class="text-[10px] font-bold text-gold-700 uppercase tracking-[0.2em] mb-2">{{ $article->category }}</p>
                         @endif
                         <h3 class="font-display text-lg font-bold text-rased-950 leading-snug">{{ $article->title }}</h3>
-                        <p class="text-xs text-rased-900/55 mt-2">{{ $article->author->name }} · {{ $article->created_at->format('d/m/Y') }}</p>
+                        <p class="text-xs text-rased-900/55 mt-2 flex items-center justify-between gap-2">
+                            <span>{{ $article->author->name }} · {{ $article->created_at->format('d/m/Y') }}</span>
+                            <span class="inline-flex items-center gap-1 shrink-0">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.5 12S5.5 5 12 5s9.5 7 9.5 7-3 7-9.5 7-9.5-7-9.5-7z" /><circle cx="12" cy="12" r="3" stroke-width="1.5" /></svg>
+                                {{ number_format($article->views) }}
+                            </span>
+                        </p>
                     </div>
                 </a>
             @empty

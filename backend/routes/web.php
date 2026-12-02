@@ -88,6 +88,8 @@ Route::get('/articles/{slug}', function (string $slug) {
         ->where('status', 'published')
         ->firstOrFail();
 
+    $article->increment('views');
+
     return view('articles.show', compact('article'));
 })->where('slug', '.*-[a-zA-Z0-9]{5}$')->name('articles.show');
 

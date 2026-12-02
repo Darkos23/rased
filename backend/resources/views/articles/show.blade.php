@@ -9,7 +9,13 @@
         @endif
 
         <h1 class="font-outfit text-3xl font-extrabold text-ui-text mb-3">{{ $article->title }}</h1>
-        <p class="text-sm text-ui-muted mb-10">{{ $article->author->name }} · {{ $article->created_at->format('d/m/Y') }}</p>
+        <p class="text-sm text-ui-muted mb-10 flex items-center gap-3">
+            <span>{{ $article->author->name }} · {{ $article->created_at->format('d/m/Y') }}</span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-ui-muted/80">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.5 12S5.5 5 12 5s9.5 7 9.5 7-3 7-9.5 7-9.5-7-9.5-7z" /><circle cx="12" cy="12" r="3" stroke-width="1.5" /></svg>
+                {{ number_format($article->views) }}
+            </span>
+        </p>
 
         <div class="prose max-w-none text-ui-text">
             {!! $article->body !!}
